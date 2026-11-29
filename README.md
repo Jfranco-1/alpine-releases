@@ -2,7 +2,7 @@
 
 Alpine is a test build of Banana Native for **The Legend of Zelda: Ocarina of Time** on the **AYN Thor Max** (Snapdragon 8 Gen 2, Adreno 740). Each release here is one test build: the app (APK) and a tester bundle with the GPU driver and the tester guide.
 
-These builds are for invited testers. Please don't repost the files or this page.
+Anyone with a Thor Max and their own dump is welcome to test. Share this page rather than the files, so everyone gets the newest build and its notes.
 
 The app contains no game files, keys or firmware. You need your own dump of the game, made from your own console.
 

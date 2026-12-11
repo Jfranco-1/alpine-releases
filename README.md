@@ -103,4 +103,6 @@ Alpine checks this repository every time it opens:
 ---
 
 > [!NOTE]
-> Alpine is an independent open-source graphics and runtime project. It contains **no copyrighted software, keys, or firmware**.
+> Alpine is an independent open-source graphics and runtime project. It contains **no console software, keys, or firmware**, and works only with files you dumped from hardware you own.
+>
+> **Source code:** every release includes `Alpine-<version>-source.tar.gz`, the complete source that build was made from. Alpine's APK is licensed GPL-3.0-or-later as a whole; the project's own files are MIT. The "Source code (zip)" links GitHub adds automatically are only this page's files.

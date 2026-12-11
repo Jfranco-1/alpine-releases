@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" role="img" aria-label="Alpine — Test Releases">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#07101E"/>
+      <stop offset="62%" stop-color="#0E2540"/>
+      <stop offset="100%" stop-color="#153A55"/>
+    </linearGradient>
+    <radialGradient id="aurora" cx="50%" cy="100%" r="65%">
+      <stop offset="0%" stop-color="#3FC7A8" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#3FC7A8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#3FC7A8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="auroraRibbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7FE0BE" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#7FE0BE" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#4FD1C5" stop-opacity="0.28"/>
+      <stop offset="80%" stop-color="#7FE0BE" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#7FE0BE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mintLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7FE0BE" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#7FE0BE" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#7FE0BE" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#7FE0BE" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="260" rx="18" fill="url(#sky)"/>
+  <rect width="960" height="260" rx="18" fill="url(#aurora)"/>
+
+  <!-- Subtle aurora arc -->
+  <path d="M90,175 Q310,70 530,122 T890,95 L890,145 Q660,185 480,152 T90,205 Z" fill="url(#auroraRibbon)"/>
+
+  <!-- Stars -->
+  <g fill="#EAF2F9">
+    <circle cx="96" cy="48" r="1.4" opacity="0.75"/>
+    <circle cx="152" cy="84" r="1.0" opacity="0.5"/>
+    <circle cx="218" cy="36" r="1.6" opacity="0.8"/>
+    <circle cx="288" cy="64" r="1.1" opacity="0.55"/>
+    <circle cx="352" cy="32" r="1.2" opacity="0.6"/>
+    <circle cx="614" cy="40" r="1.3" opacity="0.65"/>
+    <circle cx="696" cy="66" r="1.1" opacity="0.5"/>
+    <circle cx="764" cy="38" r="1.6" opacity="0.85"/>
+    <circle cx="826" cy="78" r="1.1" opacity="0.55"/>
+    <circle cx="878" cy="46" r="1.4" opacity="0.7"/>
+  </g>
+
+  <!-- Subtle distant ridge silhouette -->
+  <path d="M0,260 L0,210 L120,168 L220,198 L330,162 L440,202 L580,174 L700,198 L820,160 L960,196 L960,260 Z" fill="#0B1E34" opacity="0.65"/>
+
+  <!-- Centered Alpine snowcapped peak emblem (exact geometry from app launcher icon) -->
+  <g transform="translate(384, 18) scale(2.05)">
+    <path fill="#2C4D70" d="M67,31 L86,55 L50,55 Z"/>
+    <path fill="#C3D4E3" d="M67,31 L72.6,38.1 L70,36.8 L67.6,39.2 L65,36.6 L62.6,37.4 Z"/>
+    <path fill="#6F94B6" d="M50,22 L50,55 L27,55 Z"/>
+    <path fill="#3F6488" d="M50,22 L73,55 L50,55 Z"/>
+    <path fill="#F6FAFD" d="M50,22 L50,35.5 L47.4,33.2 L45.2,35.8 L42.6,33.8 L41.1,34.9 Z"/>
+    <path fill="#CCDCE9" d="M50,22 L59.4,35.5 L56.6,34 L53.9,36.6 L50,35.5 Z"/>
+  </g>
+
+  <!-- Mint horizon line -->
+  <rect x="280" y="138" width="400" height="2.4" rx="1.2" fill="url(#mintLine)"/>
+
+  <!-- Wordmark and subtitle -->
+  <text x="480" y="182" text-anchor="middle" fill="#F2F7FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="11">ALPINE</text>
+  <text x="480" y="212" text-anchor="middle" fill="#9BC3D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" letter-spacing="1.2">Android Vulkan Runtime · Turnip Driver Releases</text>
+  <text x="480" y="234" text-anchor="middle" fill="#7FE0BE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.8" opacity="0.88">AYN THOR MAX · SNAPDRAGON 8 GEN 2 · ADRENO 740</text>
+</svg>
